@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Cloud Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="header-content">
+
+            <div class="logo">
+                ☁
+            </div>
+
+            <div>
+                <h1>Smart Cloud Dashboard</h1>
+
+                <p>
+                    Explore weather, books and GitHub
+                    using cloud APIs
+                </p>
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- MAIN DASHBOARD -->
+
+    <main class="container">
+
+
+        <!-- WELCOME -->
+
+        <div class="welcome">
+
+            <h2>Welcome to your dashboard 👋</h2>
+
+            <p>
+                Use the services below to retrieve
+                information from different cloud APIs.
+            </p>
+
+        </div>
+
+
+
+        <!-- TOP CARDS -->
+
+        <div class="top-grid">
+
+
+            <!-- WEATHER -->
+
+            <section class="card weather-card">
+
+                <div class="card-header">
+
+                    <div class="card-icon weather-icon">
+                        🌤️
+                    </div>
+
+                    <div>
+                        <h2>Weather</h2>
+
+                        <p>
+                            Check current weather
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <input id="city" type="text" placeholder="Enter city name">
+
+                    <button onclick="getWeather()">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <div id="weather" class="result">
+
+                    <div class="empty">
+
+                        <span>🌍</span>
+
+                        <p>
+                            Enter a city to see
+                            current weather
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- GITHUB -->
+
+            <section class="card github-card">
+
+                <div class="card-header">
+
+                    <div class="card-icon github-icon">
+                        🐙
+                    </div>
+
+                    <div>
+                        <h2>GitHub User</h2>
+
+                        <p>
+                            Explore GitHub profiles
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="search-box">
+
+                    <input id="username" type="text" placeholder="Enter GitHub username">
+
+                    <button onclick="getGithub()">
+                        Search
+                    </button>
+
+                </div>
+
+
+                <div id="github" class="result">
+
+                    <div class="empty">
+
+                        <span>👤</span>
+
+                        <p>
+                            Search for a GitHub user
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+
+        <!-- BOOKS -->
+
+        <section class="card books-section">
+
+            <div class="card-header">
+
+                <div class="card-icon books-icon">
+                    📚
+                </div>
+
+                <div>
+
+                    <h2>Book Search</h2>
+
+                    <p>
+                        Discover books related to
+                        your favorite topics
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="search-box">
+
+                <input id="topic" type="text" placeholder="Enter a topic e.g. Python">
+
+                <button onclick="getBooks()">
+                    Search Books
+                </button>
+
+            </div>
+
+
+            <div id="books" class="books">
+
+                <div class="empty">
+
+                    <span>📖</span>
+
+                    <p>
+                        Search for books by topic
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FEEDBACK -->
+
+        <section class="card feedback-section">
+
+            <div class="card-header">
+
+                <div class="card-icon feedback-icon">
+                    💬
+                </div>
+
+                <div>
+
+                    <h2>Send Feedback</h2>
+
+                    <p>
+                        Share your thoughts about
+                        the dashboard
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <form id="feedbackForm" class="feedback-form">
+
+                <div class="form-row">
+
+                    <input id="name" type="text" placeholder="Your name" required>
+
+                </div>
+
+
+                <textarea id="message" placeholder="Write your feedback..." required>
+                </textarea>
+
+
+                <button type="submit">
+                    Send Feedback
+                </button>
+
+            </form>
+
+
+            <p id="feedback" class="feedback-message">
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            ☁ Smart Cloud Dashboard
+        </p>
+
+        <span>
+            Cloud Computing Laboratory
+        </span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
